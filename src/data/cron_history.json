@@ -138,5 +138,19 @@
     "actor": "system",
     "commitSha": "local-dev",
     "status": "success"
+  },
+  {
+    "id": "cron-2026-11-17",
+    "type": "cron",
+    "runId": "44013822933",
+    "runNumber": 5,
+    "scheduledTime": "2026-11-17T03:14:00.000Z",
+    "actualTime": "2026-11-17T03:58:01.204Z",
+    "delayMs": 2641204,
+    "delaySeconds": 2641,
+    "delayFormatted": "+44m 1s",
+    "actor": "baotrivn",
+    "commitSha": "aaf5c323694c4783416a52f075b4fee0a9a1eeb3",
+    "status": "success"
   }
 ]
