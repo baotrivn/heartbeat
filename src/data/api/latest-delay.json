@@ -1,14 +1,14 @@
 {
-  "id": "cron-2026-11-17",
+  "id": "cron-2026-12-17",
   "type": "cron",
-  "runId": "44013822933",
-  "runNumber": 5,
-  "scheduledTime": "2026-11-17T03:14:00.000Z",
-  "actualTime": "2026-11-17T03:58:01.204Z",
-  "delayMs": 2641204,
-  "delaySeconds": 2641,
-  "delayFormatted": "+44m 1s",
+  "runId": "50022924135",
+  "runNumber": 6,
+  "scheduledTime": "2026-12-17T03:14:00.000Z",
+  "actualTime": "2026-12-17T09:40:36.259Z",
+  "delayMs": 23196259,
+  "delaySeconds": 23196,
+  "delayFormatted": "+6h 26m 36s",
   "actor": "baotrivn",
-  "commitSha": "aaf5c323694c4783416a52f075b4fee0a9a1eeb3",
+  "commitSha": "d823ad61903f7e8255632a95f933fd1340e79fd1",
   "status": "success"
 }
